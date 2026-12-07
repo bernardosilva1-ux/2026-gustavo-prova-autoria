@@ -1,0 +1,35 @@
+/*corpo da pagina*/
+body{
+  background-color:#ff0000;
+  color:white;
+  font-family: Arial;
+  
+}
+/* título */
+H1{
+  color:#FFFF
+}
+
+/* paragrafo */
+p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* configuração geral */
+* {
+  margin: 2;
+  padding: 2;
+  box-sizing: border-box;
+}
+
+
+/* Rodapé */
+footer {
+    background-color:#Ffff;
+    color: #000;
+    padding: 30px 15px;
+    text-align: center;
+    margin-top: 40px;
+}
+
